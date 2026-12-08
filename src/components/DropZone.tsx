@@ -156,7 +156,7 @@ export const DropZone: React.FC<DropZoneProps> = ({
             <Sparkles className="h-4 w-4 text-blue-600 dark:text-blue-400" />
             <span className="text-xs font-semibold text-zinc-900 dark:text-zinc-50">Try with a real test photo</span>
             <span className="hidden text-xs text-zinc-500 dark:text-zinc-400 md:inline">
-              — embedded with real C2PA, IPTC DigitalSourceType &amp; camera EXIF
+              (embedded with real C2PA, IPTC DigitalSourceType &amp; camera EXIF)
             </span>
           </div>
         </div>

@@ -407,14 +407,13 @@ export function App() {
         {/* Compact Authoritative Hero */}
         <section className="mb-8 max-w-2xl">
           <h1 className="text-3xl font-bold tracking-tight text-zinc-950 dark:text-zinc-50 sm:text-4xl">
-            Strip AI tags. Keep your camera.
+            Strip AI tags. Keep your camera data.
           </h1>
           <p className="mt-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-base">
             Surgically deletes <span className="font-medium text-zinc-900 dark:text-zinc-100">C2PA</span>,{' '}
             <span className="font-medium text-zinc-900 dark:text-zinc-100">IPTC DigitalSourceType</span>, and
-            generative edit metadata from your photos (JPEG, PNG, WebP, GIF)—so enhanced shots don&apos;t get
-            unfairly flagged as &ldquo;AI Info&rdquo; on Instagram. Authentic camera EXIF and pixels stay 100%
-            untouched.
+            generative edit metadata from your photos (JPEG, PNG, WebP, GIF). Enhanced shots will not get unfairly
+            flagged as &ldquo;AI Info&rdquo; on Instagram, while authentic camera EXIF and pixels stay 100% untouched.
           </p>
         </section>
 
