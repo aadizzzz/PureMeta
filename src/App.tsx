@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Header } from './components/Header';
 import { DropZone } from './components/DropZone';
 import { Workspace } from './components/Workspace';
@@ -511,6 +512,7 @@ export function App() {
         isInstalled={isInstalled}
       />
       <Analytics />
+      <SpeedInsights />
     </div>
   );
 }
