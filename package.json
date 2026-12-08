@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.1.1",
     "clsx": "2.1.1",
     "i": "^0.3.7",
     "jszip": "^3.10.2",
