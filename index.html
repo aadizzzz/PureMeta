@@ -10,9 +10,107 @@
     <meta name="apple-mobile-web-app-title" content="PureMeta" />
     <meta
       name="description"
-      content="Free, 100% on-device surgical AI metadata scrubber for images. Strip C2PA, IPTC DigitalSourceType, and Generative AI tags while preserving real camera EXIF and pixel quality."
+      content="Free, 100% on-device AI metadata remover for images. Surgically strip C2PA Content Credentials, IPTC DigitalSourceType, Midjourney, DALL-E, ChatGPT, Stable Diffusion, and Generative AI tags while preserving real camera EXIF and pixel quality."
     />
-    <title>PureMeta — Surgical AI Metadata Scrubber for Images</title>
+    <meta
+      name="keywords"
+      content="remove AI metadata, AI metadata remover, strip C2PA metadata, remove Content Credentials, remove IPTC DigitalSourceType, remove Midjourney metadata, remove DALL-E metadata, remove Stable Diffusion metadata, remove ChatGPT image metadata, AI image metadata scrubber, EXIF metadata cleaner, remove AI watermark metadata, PureMeta, lossless metadata remover"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="author" content="PureMeta" />
+    <link rel="canonical" href="https://puremeta.vercel.app/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://puremeta.vercel.app/" />
+    <meta property="og:site_name" content="PureMeta" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="PureMeta — Remove AI Metadata from Images | Free C2PA &amp; EXIF Scrubber" />
+    <meta
+      property="og:description"
+      content="100% client-side AI metadata scrubber. Strip C2PA, IPTC DigitalSourceType, XMP, and Generative AI tags from PNG, JPEG, and WebP images without uploading files or losing pixel quality."
+    />
+    <meta property="og:image" content="https://puremeta.vercel.app/icon.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://puremeta.vercel.app/" />
+    <meta name="twitter:title" content="PureMeta — Remove AI Metadata from Images | Free C2PA &amp; EXIF Scrubber" />
+    <meta
+      name="twitter:description"
+      content="Free, private, on-device AI metadata remover. Surgically strip C2PA Content Credentials, IPTC DigitalSourceType, and AI generator tags while keeping camera EXIF intact."
+    />
+    <meta name="twitter:image" content="https://puremeta.vercel.app/icon.svg" />
+
+    <title>PureMeta — Remove AI Metadata from Images | Free C2PA, IPTC &amp; EXIF Scrubber</title>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "PureMeta",
+            "url": "https://puremeta.vercel.app/",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Works offline in modern browsers.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Free, 100% on-device surgical AI metadata scrubber for images. Strip C2PA Content Credentials, IPTC DigitalSourceType, XMP, and Generative AI tags from PNG, JPEG, and WebP while preserving real camera EXIF and pixel quality.",
+            "featureList": [
+              "Remove C2PA Content Credentials and JUMBF manifests",
+              "Strip IPTC DigitalSourceType (trainedAlgorithmicMedia) tags",
+              "Remove Midjourney, DALL-E, ChatGPT, Stable Diffusion, and Flux XMP/PNG text chunks",
+              "Preserve authentic camera EXIF metadata and original pixel quality",
+              "100% client-side processing with zero server uploads"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How do I remove AI metadata from an image without losing quality?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Drop your PNG, JPEG, or WebP image into PureMeta. It surgically removes C2PA Content Credentials, IPTC DigitalSourceType, XMP, and generator text chunks directly in your browser without re-encoding pixels, preserving 100% original image quality."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does PureMeta upload my images to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. PureMeta runs 100% locally on your device inside your browser. Your images and metadata never leave your computer or phone."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What AI metadata tags can PureMeta remove?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "PureMeta detects and strips C2PA / CAI JUMBF manifests, IPTC DigitalSourceType (such as trainedAlgorithmicMedia), Adobe Firefly/Photoshop generative AI XMP tags, and PNG/EXIF prompt parameters from Midjourney, DALL-E, ChatGPT, Stable Diffusion, ComfyUI, and Flux."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I keep my camera EXIF data while removing AI tags?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. PureMeta performs surgical metadata scrubbing—removing AI provenance and generator tags while preserving real camera EXIF fields like lens, shutter speed, ISO, and color profile."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <script>
       (function () {
         try {

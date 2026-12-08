@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://puremeta.vercel.app/sitemap.xml
